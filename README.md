@@ -8,7 +8,7 @@
   J'aime explorer, nettoyer et analyser des données pour produire des indicateurs clairs et utiles à la décision. Mon parcours croise informatique, statistiques, analyse de données et développement (Python, SQL, Excel, Power BI, R).
 
 <p align="center">
-  🔍 Recherche <strong>un stage en mai </strong>  et <strong>un contrat d'apprentissage</strong> pour la rentrée 2027-2028 en analyse de données, décisionnel ou traitement de données.
+  🔍 Recherche <strong>un stage en mai </strong>  et <strong>un contrat d'apprentissage pour la rentrée 2027-2028 </strong> en analyse de données, décisionnel ou traitement de données.
 </p>
 
 <p align="center">
