@@ -9,7 +9,7 @@
   J'aime explorer, nettoyer et analyser des données pour produire des indicateurs clairs et utiles à la décision. Mon parcours croise informatique, statistiques, analyse de données et développement (Python, SQL, Excel, Power BI, R).
 
 <p align="center">
-  🔍 Recherche un **stage en mai** et un **contrat d'apprentissage pour la rentrée 2027-2028** en analyse de données, décisionnel ou traitement de données.
+  🔍 Recherche un stage en mai et un contrat d'apprentissage pour la rentrée 2027-2028 en analyse de données, décisionnel ou traitement de données.
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 <br>
 
 - 🧠 J'approfondis mes compétences en **Analyse Statistique** (avec **R, Jamovi**) et en **Gestion de Projets Data** ( **Git, GitHub et Scrum**).
-- 👨‍💻 📊 Projets phares : *IsolationForest-Health-CPAM* (détection d'anomalies et tableau de bord Streamlit) et *Inclusion-numerique-France* (croisement de données INSEE et ARCEP). [ici](https://github.com/InnocentAll).
+- 📊 Projets phares : *IsolationForest-Health-CPAM* (détection d'anomalies et tableau de bord Streamlit) et *Inclusion-numerique-France* (croisement de données INSEE et ARCEP). [ici](https://github.com/InnocentAll).
 - 📝 J'écris régulièrement des articles sur [ma_page](https://www.facebook.com/profile.php?id=100088193981070).
 - ✉️ Contact : **allamdjidjimrasseminnocent@gmail.com**.
 - 🌐 Portfolio : [mon_portfolio](https://innocentall.github.io/).
