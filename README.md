@@ -1,16 +1,15 @@
 <h2 align="center">Salut 👋, je suis ALLAMADJI Innocent</h2>
 
 <p align="center">
-  <strong>Data Scientist junior | Data Analyst </strong><br>
+  <strong>Étudiant en Master 1 MASSPOP (Université d'Aix-Marseille) Data Analyst | Data Scientist junior </strong><br>
   Passionné par l'extraction de connaissances à partir de données complexes pour faciliter la prise de décision.
 </p>
 
 <p align="center">
-  Je me spécialise dans le <strong>Machine Learning</strong> (Scikit-learn) et le <strong>Deep Learning</strong> (Keras, TensorFlow)pour l'analyse prédictive.
-</p>
+  J'aime explorer, nettoyer et analyser des données pour produire des indicateurs clairs et utiles à la décision. Mon parcours croise informatique, statistiques, analyse de données et développement (Python, SQL, Excel, Power BI, R).
 
 <p align="center">
-  Toujours à la recherche de nouvelles opportunités de stage en Mai et d'alternance en septembre 2027 dans l'analyse de données.
+  🔍 Recherche un **stage en mai** et un **contrat d'apprentissage pour la rentrée 2027-2028** en analyse de données, décisionnel ou traitement de données.
 </p>
 
 <p align="center">
@@ -20,10 +19,10 @@
 <br>
 
 - 🧠 J'approfondis mes compétences en **Analyse Statistique** (avec **R, Jamovi**) et en **Gestion de Projets Data** ( **Git, GitHub et Scrum**).
-- 👨‍💻 Tous mes projets sont disponibles [ici](https://github.com/InnocentAll).
+- 👨‍💻 📊 Projets phares : *IsolationForest-Health-CPAM* (détection d'anomalies et tableau de bord Streamlit) et *Inclusion-numerique-France* (croisement de données INSEE et ARCEP). [ici](https://github.com/InnocentAll).
 - 📝 J'écris régulièrement des articles sur [ma_page](https://www.facebook.com/profile.php?id=100088193981070).
-- 📫 Comment me joindre **allamdjidjimrasseminnocent@gmail.com**.
-- 📄 Connaître mes expériences [mon_portfolio](https://innocentall.github.io/).
+- ✉️ Contact : **allamdjidjimrasseminnocent@gmail.com**.
+- 🌐 Portfolio : [mon_portfolio](https://innocentall.github.io/).
 
 ---
 ### Langages et Outils
