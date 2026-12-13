@@ -1,7 +1,7 @@
 <h2 align="center">Salut 👋, je suis ALLAMADJI Innocent</h2>
 
 <p align="center">
-  <strong>Data Scientist | Analyste de Données | Ingénieur Big Data</strong><br>
+  <strong>Data Scientist junior | Data Analyst </strong><br>
   Passionné par l'extraction de connaissances à partir de données complexes pour faciliter la prise de décision.
 </p>
 
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  Toujours à la recherche de nouvelles opportunités de stage en Avril et d'alternance en septembre dans l'analyse de données.
+  Toujours à la recherche de nouvelles opportunités de stage en Mai et d'alternance en septembre 2027 dans l'analyse de données.
 </p>
 
 <p align="center">
