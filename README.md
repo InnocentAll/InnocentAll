@@ -17,7 +17,7 @@
 
 <br>
 
-- 🧠 Je renforce mes bases en **Modèle linéaire et estimation, Statistique descriptive et inférentielle,Méthodes d'enquête et sondage, Analyse de données multidimensionnelles (ACP, AFC, ACM)** et en **Démographiea** ( **R, QGIS et Python**).
+- 🧠 Je renforce mes bases en **Modèle linéaire et estimation, Statistique descriptive et inférentielle,Méthodes d'enquête et sondage, Analyse de données multidimensionnelles** (ACP, AFC, ACM) et en **Démographie** ( **R, QGIS et Python**).
 - 📊 Projets phares : *IsolationForest-Health-CPAM* (détection d'anomalies et tableau de bord Streamlit) et *Inclusion-numerique-France* (croisement de données INSEE et ARCEP). [ici](https://github.com/InnocentAll).
 - 📝 J'écris régulièrement des articles sur [ma_page](https://www.facebook.com/profile.php?id=100088193981070).
 - ✉️ Contact : **allamdjiinnocent@gmail.com**.
