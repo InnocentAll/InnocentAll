@@ -1,8 +1,7 @@
 <h2 align="center">Salut 👋, je suis ALLAMADJI Innocent</h2>
 
 <p align="center">
-  <strong>Étudiant en Master 1 MASSPOP (Université d'Aix-Marseille) Data Analyst | Data Scientist junior </strong><br>
-  Passionné par l'extraction de connaissances à partir de données complexes pour faciliter la prise de décision.
+  <strong>Étudiant en Master 1 MASSPOP (Université d'Aix-Marseille) Data Analyst | Data Scientist junior </strong>
 </p>
 
 <p align="center">
